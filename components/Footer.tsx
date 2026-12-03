@@ -1,14 +1,15 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { contactDetails } from "@/lib/contact";
 
 const footerLinks = [
-  { label: "Home", href: "#home" },
-  { label: "Services", href: "#services" },
-  { label: "About", href: "#about" },
-  { label: "Work", href: "#portfolio" },
-  { label: "Contact", href: "#contact" },
+  { label: "Home", href: "/" },
+  { label: "Services", href: "/services" },
+  { label: "About", href: "/about" },
+  { label: "Work", href: "/work" },
+  { label: "Contact", href: "/contact" },
 ];
 
 export default function Footer() {
@@ -32,7 +33,7 @@ export default function Footer() {
           </h2>
 
           <a
-            href="#contact"
+              href="/contact"
             className="group mt-10 inline-flex items-center gap-6 rounded-full border border-white/25 px-7 py-5 transition-all duration-300 hover:bg-white hover:text-[#1E293B]"
           >
             <span>Start a conversation</span>
@@ -44,9 +45,9 @@ export default function Footer() {
 
         <div className="grid gap-12 py-14 md:grid-cols-3">
           <div>
-            <a href="#home" className="text-4xl font-bold tracking-[-0.08em]">
+            <Link href="/" className="text-4xl font-bold tracking-[-0.08em]">
               ARFA<span className="text-white/40">.</span>
-            </a>
+            </Link>
 
             <p className="mt-5 max-w-sm text-sm leading-7 text-white/50">
               An independent creative and digital agency helping businesses
@@ -101,9 +102,9 @@ export default function Footer() {
 
           <p>CREATIVE THINKING. DIGITAL GROWTH.</p>
 
-          <a href="#home" className="transition-colors hover:text-white">
+          <Link href="/" className="transition-colors hover:text-white">
             BACK TO TOP ↑
-          </a>
+          </Link>
         </div>
       </div>
     </footer>

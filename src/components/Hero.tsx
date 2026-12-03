@@ -53,7 +53,7 @@ export default function Hero() {
             className="mt-10 flex flex-wrap gap-4"
           >
             <a
-              href="#contact"
+              href="/contact"
               className="group flex items-center gap-3 rounded-full bg-lime-400 px-7 py-4 font-bold text-black transition hover:bg-lime-300"
             >
               Let&apos;s Grow Your Brand
@@ -64,7 +64,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="#portfolio"
+              href="/work"
               className="flex items-center gap-3 rounded-full border border-white/15 px-7 py-4 font-medium text-white transition hover:border-lime-400 hover:text-lime-400"
             >
               <Play size={16} />

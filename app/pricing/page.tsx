@@ -14,10 +14,11 @@ const engagements = [
   ["Ongoing partnership", "For teams who need consistent creative or digital support.", ["Shared priorities and cadence", "Agreed monthly scope", "Regular review and learning", "Flexible planning as needs evolve"]],
 ] as const;
 const scopeOptions = [
-  ["Website development", "A focused digital home for your business.", "Page planning", "Responsive design and build", "Launch handover"],
-  ["E-commerce", "A considered path from product discovery to checkout.", "Catalogue and journey planning", "Storefront design and setup", "Launch guidance"],
-  ["Digital marketing", "Connected channel and campaign support.", "Channel planning", "Creative and campaign coordination", "Review and recommendations"],
-  ["Custom development", "A tailored digital tool for a specific workflow.", "Requirements discovery", "Workflow and interface design", "Build and support planning"],
+  ["Digital marketing", "Connected campaigns built to reach the right audience and grow demand.", "Channel and audience planning", "Creative, ads and content", "Performance review and optimisation"],
+  ["Branding & creative design", "A distinctive identity and creative system for every touchpoint.", "Brand discovery and direction", "Identity and design assets", "Creative campaign concepts"],
+  ["Video & content creation", "Useful, engaging visual stories shaped for your channels.", "Content planning", "Video and photography", "Editing and delivery"],
+  ["Website development", "A focused digital home for your business and customers.", "Page and journey planning", "Responsive design and build", "Launch handover"],
+  ["Software & technology", "A tailored digital tool or reliable support for your workflow.", "Requirements discovery", "Application or system planning", "Build and support planning"],
 ] as const;
 const faqs = [["Why are there no fixed package prices?", "The right scope depends on your goals, deliverables, timing and support needs. We provide a clear fee after understanding those details."], ["Can I start with a smaller project?", "Yes. A focused brief can be a useful way to solve one priority and learn how we work together."], ["What happens after I enquire?", "We discuss your goals and context, clarify the work, then share a proposal with the scope, timeline and fee."], ["Do you offer ongoing support?", "Ongoing arrangements can be discussed where the work and cadence are a good fit. The scope is agreed before it begins."]];
 

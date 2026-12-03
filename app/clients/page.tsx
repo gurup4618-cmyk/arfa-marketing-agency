@@ -1,11 +1,11 @@
-﻿import type { Metadata } from "next";
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import PageBanner from "@/components/PageBanner";
 import Reveal from "@/components/Reveal";
 import ClientShowcase from "@/components/ClientShowcase";
 
-export const metadata: Metadata = { title: "Clients", description: "Meet five of the businesses collaborating with ARFA." };
+export const metadata: Metadata = { title: "Clients", description: "Meet six of the businesses collaborating with ARFA." };
 
 export default function ClientsPage() {
   return <main id="main" className="page clients-page"><div className="wrap">

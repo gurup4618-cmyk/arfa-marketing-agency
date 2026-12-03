@@ -98,7 +98,7 @@ export default function Hero() {
               </p>
 
               <a
-                href="#services"
+              href="/services"
                 className="mt-8 inline-flex items-center gap-4 rounded-full bg-white px-7 py-4 text-sm font-semibold text-[#1E293B] transition hover:bg-[#E2E8F0]"
               >
                 Discover ARFA
@@ -193,7 +193,7 @@ export default function Hero() {
           </p>
 
           <a
-            href="#contact"
+            href="/contact"
             className="inline-flex items-center gap-3 text-sm font-bold text-[#1E293B]"
           >
             Let&apos;s create something great <span>↗</span>

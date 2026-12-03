@@ -1,11 +1,2 @@
-﻿import Navbar from "@/components/Navbar";
-import Hero from "@/components/Hero";
-
-export default function Home() {
-  return (
-    <main className="min-h-screen bg-[#080808]">
-      <Navbar />
-      <Hero />
-    </main>
-  );
-}
+// Keep the source-tree entry point aligned with the active root App Router page.
+export { default } from "../../app/page";

@@ -145,7 +145,7 @@ export default function Testimonials() {
             </div>
 
             <a
-              href="#contact"
+              href="/contact"
               className="group inline-flex w-fit items-center gap-5 rounded-full bg-white px-8 py-5 text-[#1E293B] transition-all duration-300 hover:bg-[#E2E8F0]"
             >
               <span>Talk to our team</span>

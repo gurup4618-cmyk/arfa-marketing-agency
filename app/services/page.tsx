@@ -8,7 +8,7 @@ import { contactDetails } from "@/lib/contact";
 
 export const metadata: Metadata = {
   title: "Services",
-  description: "Explore ARFA's website, software, branding and digital marketing services, designed to move your business forward.",
+  description: "ARFA is a digital marketing agency for social media, paid advertising, SEO, creative campaigns, content and digital experiences.",
 };
 
 const features = [
@@ -27,7 +27,7 @@ const process = [
 ] as const;
 
 const faqs = [
-  ["What services does ARFA Marketing Agency offer?", "We bring together website and e-commerce development, custom software, mobile applications, digital marketing, SEO, social media, performance marketing, branding, UI/UX design and website care."],
+  ["What services does ARFA Marketing Agency offer?", "ARFA leads with digital marketing, including social media, Meta and Google Ads, performance marketing, SEO, content marketing and lead generation. We also provide branding and creative design, video and content creation, website development, and software and technology solutions."],
   ["Can I choose multiple services?", "Yes. We can combine services around your goals, audience and priorities, then shape a clear scope for the work."],
   ["Do you work with small businesses?", "Yes. We work with businesses at different stages and can discuss a scope that fits your needs."],
   ["Can you develop a website according to my requirements?", "Absolutely. We discuss your requirements, customers and goals, then plan a website around them."],
@@ -42,21 +42,22 @@ export default function ServicesPage() {
         <div className="sx-hero-copy">
           <Reveal>
             <p className="sx-eyebrow"><span>ARFA</span> / OUR SERVICES</p>
-            <h1 id="sx-hero-title">Digital solutions that move your business <em>forward.</em></h1>
-            <p className="sx-hero-description">From building your digital presence to growing your brand, we bring creativity, technology and strategy together to help your business move forward.</p>
+            <h1 id="sx-hero-title">Digital marketing that moves your business <em>forward.</em></h1>
+            <p className="sx-hero-description">We help ambitious businesses get seen, earn attention and grow through strategic digital marketing, distinctive creative and purposeful content.</p>
             <div className="sx-hero-actions"><a className="sx-button sx-button-dark" href="#sx-services">Explore Our Services <ArrowDown size={16} /></a><Link className="sx-button sx-button-outline" href="/contact">Let&apos;s Talk <ArrowUpRight size={16} /></Link></div>
           </Reveal>
         </div>
-        <Reveal className="sx-hero-visual"><Image src="/images/site-redesign/camera-editorial-warm.jpg" alt="A camera, printed photographs and stationery arranged on a sunlit creative desk" fill priority sizes="(max-width: 760px) 100vw, 52vw" /><span className="sx-photo-tag">Ideas / Made tangible</span><span className="sx-visual-index">01 — 11</span></Reveal>
+        <Reveal className="sx-hero-visual"><Image src="/images/site-redesign/camera-editorial-warm.jpg" alt="A camera, printed photographs and stationery arranged on a sunlit creative desk" fill priority sizes="(max-width: 760px) 100vw, 52vw" /><span className="sx-photo-tag">Ideas / Made tangible</span><span className="sx-visual-index">01 — 05</span></Reveal>
       </section>
 
       <section id="sx-services" className="sx-services sx-container" aria-labelledby="sx-services-title">
-        <Reveal className="sx-section-heading"><div><p className="sx-eyebrow">What we do / 01—11</p><h2 id="sx-services-title">A connected set of<br /><em>digital capabilities.</em></h2></div><p>One team for the ideas, technology and experiences that help your business move forward.</p></Reveal>
+        <Reveal className="sx-section-heading"><div><p className="sx-eyebrow">What we do / 01—05</p><h2 id="sx-services-title">Marketing-led.<br /><em>Made to move you forward.</em></h2></div><p>Start with strategy, campaigns and creative, then bring every digital touchpoint together.</p></Reveal>
         <div className="sx-card-grid">
           {services.map((service) => <Reveal key={service.id} id={service.id} className="sx-card-wrap">
-            <Link className="sx-service-card" href={`/contact?service=${encodeURIComponent(service.title)}`} aria-label={`Discuss ${service.title}`}>
-              <div className="sx-card-image"><Image src={`/images/site-redesign/${service.image}`} alt={service.alt} fill sizes="(max-width: 700px) 100vw, (max-width: 1050px) 50vw, 33vw" /><span className="sx-card-number">{service.number} / ARFA</span><span className="sx-card-arrow" aria-hidden="true"><ArrowUpRight size={20} /></span></div>
-              <div className="sx-card-copy"><div><h3>{service.title}</h3><p>{service.description}</p></div><span className="sx-card-cta">Explore service <ArrowRight size={15} /></span></div>
+            {service.id === "branding-creative-design" && <span id="branding-graphic-design" className="service-anchor-alias" aria-hidden="true" />}
+            <Link className={`sx-service-card${service.number === "01" ? " sx-service-card-featured" : ""}`} href={`/contact?service=${encodeURIComponent(service.title)}`} aria-label={`Discuss ${service.title}`}>
+              <div className="sx-card-image"><Image src={service.image} alt={service.alt} fill sizes="(max-width: 700px) 100vw, (max-width: 1050px) 50vw, 33vw" loading="lazy" /><span className="sx-card-number">{service.number} / ARFA</span><span className="sx-card-arrow" aria-hidden="true"><ArrowUpRight size={20} /></span></div>
+              <div className="sx-card-copy"><div><h3>{service.title}</h3><p>{service.description}</p><ul className="sx-offering-list">{service.offerings.map((offering) => <li key={offering.id} id={offering.id}><strong>{offering.title}</strong><span>{offering.description}</span></li>)}</ul></div><span className="sx-card-cta">Discuss this service <ArrowRight size={15} /></span></div>
             </Link>
           </Reveal>)}
         </div>

@@ -6,8 +6,8 @@ import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Minus, Plus } from "lucide-react";
 
 const questions = [
-  ["What services does ARFA Marketing Agency provide?", "ARFA provides website development, e-commerce development, custom software, mobile application development, digital marketing, SEO, social media marketing, performance marketing, branding, graphic design, UI/UX design and website maintenance."],
-  ["How can ARFA help my business grow online?", "We help businesses build a stronger digital presence through websites, branding, digital marketing strategies, advertising, SEO and creative solutions tailored to their business goals."],
+  ["What services does ARFA Marketing Agency provide?", "ARFA is a digital marketing agency offering social media marketing, Meta and Google Ads, performance marketing, SEO, content marketing and lead generation, followed by branding and creative design, video and content creation, website development, and software and technology solutions."],
+  ["How can ARFA help my business grow online?", "We help businesses reach the right audience through digital marketing strategy, advertising, SEO, creative campaigns and engaging content tailored to their goals."],
   ["Do you develop custom websites?", "Yes. We develop websites tailored to your business, brand identity, functionality requirements and target audience."],
   ["How can I start a project with ARFA?", "You can contact us through our website, WhatsApp or social media. Tell us about your business and project, and we will discuss the next steps."],
 ] as const;

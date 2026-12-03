@@ -164,7 +164,7 @@ export default function Services() {
             </p>
 
             <a
-              href="#contact"
+              href="/contact"
               className="group inline-flex w-fit items-center gap-5 rounded-full border border-white/30 px-7 py-4 transition-all duration-300 hover:bg-white hover:text-[#1E293B]"
             >
               <span>Let&apos;s work together</span>

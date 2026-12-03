@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Link from "next/link";
 import { contactDetails } from "@/lib/contact";
 
 export default function Contact() {
@@ -153,14 +154,38 @@ export default function Contact() {
                     <option value="" disabled>
                       Select a service
                     </option>
-                    <option>Branding & Creative</option>
-                    <option>Social Media Marketing</option>
-                    <option>Performance Marketing</option>
-                    <option>Website Development</option>
-                    <option>E-commerce</option>
-                    <option>Photography & Video</option>
-                    <option>SEO & Digital Marketing</option>
-                    <option>Other</option>
+                    <optgroup label="Digital Marketing">
+                      <option>Digital Marketing</option>
+                      <option>Social Media Marketing</option>
+                      <option>Meta & Google Ads</option>
+                      <option>Performance Marketing</option>
+                      <option>SEO Optimization</option>
+                      <option>Content Marketing</option>
+                      <option>Lead Generation</option>
+                    </optgroup>
+                    <optgroup label="Branding & Creative Design">
+                      <option>Brand Identity</option>
+                      <option>Graphic Design</option>
+                      <option>Creative Campaigns</option>
+                      <option>UI/UX Design</option>
+                    </optgroup>
+                    <optgroup label="Video Production & Content Creation">
+                      <option>Promotional Videos</option>
+                      <option>Reels & Social Media Content</option>
+                      <option>Product Photography</option>
+                      <option>Video Editing</option>
+                    </optgroup>
+                    <optgroup label="Website Development">
+                      <option>Business Websites</option>
+                      <option>Landing Pages</option>
+                      <option>E-commerce Websites</option>
+                    </optgroup>
+                    <optgroup label="Software & Technology Solutions">
+                      <option>Custom Software Development</option>
+                      <option>Web Applications</option>
+                      <option>Mobile Applications</option>
+                      <option>Website Maintenance & Hosting</option>
+                    </optgroup>
                   </select>
                 </div>
 
@@ -207,15 +232,15 @@ export default function Contact() {
               GOOD THINGS START WITH A CONVERSATION.
             </p>
 
-            <a
-              href="#home"
+            <Link
+              href="/"
               className="group flex w-fit items-center gap-3 text-sm font-medium"
             >
               BACK TO TOP
               <span className="transition-transform duration-300 group-hover:-translate-y-1">
                 ↑
               </span>
-            </a>
+            </Link>
           </div>
         </motion.div>
       </div>

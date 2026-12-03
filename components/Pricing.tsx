@@ -167,7 +167,7 @@ export default function Pricing() {
               </div>
 
               <a
-                href="#contact"
+                href="/contact"
                 className={`mt-10 flex items-center justify-between rounded-full px-6 py-4 transition-all duration-300 ${
                   plan.featured
                     ? "bg-white text-[#1E293B] hover:bg-[#E2E8F0]"
@@ -184,7 +184,7 @@ export default function Pricing() {
         <div className="mt-10 text-center text-sm text-[#64748B]">
           Need something different?{" "}
           <a
-            href="#contact"
+            href="/contact"
             className="font-semibold text-[#1E293B] underline underline-offset-4"
           >
             Request a custom solution.

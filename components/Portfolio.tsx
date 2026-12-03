@@ -226,7 +226,7 @@ export default function Portfolio() {
             </h3>
 
             <a
-              href="#contact"
+              href="/contact"
               className="group flex w-fit items-center gap-5 rounded-full bg-[#1E293B] px-8 py-5 text-white transition-all duration-300 hover:bg-[#334155]"
             >
               <span>Start a project</span>

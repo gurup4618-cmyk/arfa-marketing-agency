@@ -8,17 +8,17 @@ import { ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight } from "lucide-react";
 
 const slides = [
   {
-    theme: "Creative digital marketing agency",
-    title: <>Strategy meets<br /><em>creativity.</em><br />Your brand deserves more.</>,
-    description: "We help businesses build memorable brands, connect with their audience and grow through creative digital marketing, design and technology.",
+    theme: "Digital marketing agency",
+    title: <>Get seen.<br /><em>Get chosen.</em><br />Keep growing.</>,
+    description: "Strategic social media, paid campaigns and creative content that connect your brand with the right people and turn attention into growth.",
     image: "/images/site-redesign/studio-hero-warm.jpg",
     alt: "A camera, laptop and smartphone arranged on a warm creative workspace",
-    primary: "Explore Our Services",
+    primary: "Explore Digital Marketing",
     href: "/services",
     secondary: "Let's Talk",
   },
   {
-    theme: "Digital marketing",
+    theme: "Digital marketing campaigns",
     title: <>MAKE YOUR BRAND<br />IMPOSSIBLE TO IGNORE.</>,
     description: "Creative campaigns and digital strategies that connect brands with the right audiences.",
     image: "/images/site-redesign/marketing-dashboard-warm.jpg",
@@ -112,8 +112,8 @@ export default function HeroSlider() {
         </motion.div>
       </AnimatePresence>
       <div className="hero-slide-shade" />
-      <div className="hero-slide-topline"><span>Independent creative &amp; digital agency <i /> Bellary, India</span></div>
       <div className="hero-slide-content" aria-live="off">
+        <p className="hero-slide-tagline">Independent creative &amp; digital agency — Bellary, India</p>
         <AnimatePresence mode="wait" initial={false}>
           <motion.div
             key={activeIndex}
